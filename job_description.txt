@@ -1,0 +1,50 @@
+📊 JUNIOR DATA ANALYST (Fresher 2025 Batch)
+Immediate Joiners Only | PAN India | ₹5-9 LPA
+
+
+ROLE OVERVIEW:
+Build ML models & dashboards using Python/SQL/Power BI to drive business decisions. Perfect for B.E. Computer Engineering freshers with proven projects.
+
+RESPONSIBILITIES:
+- Data cleaning & preprocessing with Python (Pandas, NumPy), SQL queries
+- Dashboard development: Power BI, Tableau, Seaborn, Matplotlib, Excel
+- ML model building: XGBoost, Logistic Regression, Random Forest, SVC (target 93% F1-score)
+- NLP tasks: TF-IDF vectorization, sentiment analysis, resume classification
+- Statistical analysis: Hypothesis testing, descriptive/inferential stats
+- Model evaluation: Precision, Recall, F1-score, ROC-AUC metrics
+- Tools: JIRA, Jupyter Notebook, Google Colab, Anaconda, VS Code, MySQL
+
+REQUIRED SKILLS (Must Match All):
+✅ B.E. Computer Engineering (CGPA 7.0+) - 2021-2025[file:158]
+✅ Python, SQL, Java, HTML programming[file:158]
+✅ Power BI, Tableau, Excel dashboard creation[file:158]
+✅ Machine Learning: Regression, XGBoost, Random Forest, SVC[file:158]
+✅ NLP: TF-IDF, text classification (93% F1-score projects)[file:158]
+✅ Data processing: PDF/Docx parsing, Streamlit deployment[file:158]
+✅ Statistics: Probability, hypothesis testing[file:158]
+
+MUST-HAVE PROJECTS (Portfolio Required):
+1. Sentiment Analysis & Toxic Comment Classification (XGBoost + TF-IDF, 93% F1)[file:158]
+2. Resume Screening ML Model (Streamlit + Scikit-learn + Multi-class SVC)[file:158]
+3. Power BI/Tableau dashboard creation (internship experience)[file:158]
+
+EXPERIENCE:
+- Data Science Internship (Data cleaning, Tableau/Excel dashboards)[file:158]
+
+QUALIFICATIONS:
+- B.E. Computer Engineering (2025 Graduate)[file:158]
+- Certifications: Data Science Internship Completion[file:158]
+
+APPLICATION PROCESS:
+1. Email resume + GitHub/Portfolio 
+2. Subject: "Data Analyst Fresher | Immediate Joiner |  "
+3. Shortlist within 24 hours | Interviews next 48 hours
+
+WHY APPLY?
+- Production datasets from Day 1
+- Direct reporting to Analytics Head
+- 6-month fast-track to Senior Analyst
+
+---
+Shubham Sopan Daware | shubhamdaware855@gmail.com | 9699885477
+B.E. Computer Engineering | 2025 | LinkedIn: linkedin.com/in/shubhamdaware5477
